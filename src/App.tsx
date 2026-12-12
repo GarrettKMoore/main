@@ -10,12 +10,12 @@ const projects = [
     title: 'Functions and Models',
     description:
       'Exploring the basic ideas of functions and their use as models of real-world phenomena.',
-    link: '/functions-and-models',
+    link: `${import.meta.env.BASE_URL}functions-and-models/`,
   },
 ]
 
 function App() {
-  if (window.location.pathname === '/functions-and-models') {
+  if (window.location.pathname === `${import.meta.env.BASE_URL}functions-and-models/`) {
     return <FunctionsAndModels />
   }
 
@@ -28,10 +28,10 @@ function App() {
         </a> */}
 
         <nav>
-          <a href={`${import.meta.env.BASE_URL}`}>Home</a>
+          <a href={import.meta.env.BASE_URL}>Home</a>
           <a href="#about">About</a>
           <a href="#projects">Work</a>
-          <a href={`${import.meta.env.BASE_URL}main2.pdf`} target="_blank" rel="noopener noreferrer">
+          <a href={`${import.meta.env.BASE_URL}/main2.pdf`} target="_blank" rel="noopener noreferrer">
             CV
           </a>
         </nav>
