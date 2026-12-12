@@ -69,7 +69,7 @@ function FunctionsAndModels() {
           <a href={import.meta.env.BASE_URL}>Home</a>
           <a href="#about">About</a>
           <a href="#projects">Work</a>
-          <a href={`${import.meta.env.BASE_URL}/main2.pdf`} target="_blank" rel="noopener noreferrer">
+          <a href={`${import.meta.env.BASE_URL}main2.pdf`} target="_blank" rel="noopener noreferrer">
             CV
           </a>
         </nav>

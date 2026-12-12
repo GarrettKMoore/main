@@ -10,12 +10,17 @@ const projects = [
     title: 'Functions and Models',
     description:
       'Exploring the basic ideas of functions and their use as models of real-world phenomena.',
-    link: `${import.meta.env.BASE_URL}/FunctionsAndModels/`,
+    link: `${import.meta.env.BASE_URL}?page=functions-and-models`,
   },
 ]
 
 function App() {
-  if (window.location.pathname === `${import.meta.env.BASE_URL}/FunctionsAndModels/`) {
+
+  const currentPage = new URLSearchParams(
+    window.location.search
+  ).get('page')
+
+  if (currentPage === 'functions-and-models') {
     return <FunctionsAndModels />
   }
 
@@ -31,7 +36,7 @@ function App() {
           <a href={import.meta.env.BASE_URL}>Home</a>
           <a href="#about">About</a>
           <a href="#projects">Work</a>
-          <a href={`${import.meta.env.BASE_URL}/main2.pdf`} target="_blank" rel="noopener noreferrer">
+          <a href={`${import.meta.env.BASE_URL}main2.pdf`} target="_blank" rel="noopener noreferrer">
             CV
           </a>
         </nav>
