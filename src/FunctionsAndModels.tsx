@@ -66,10 +66,12 @@ function FunctionsAndModels() {
     <div className="site-shell fm-page">
       <header className="navbar">
         <nav>
-          <a href="/">Home</a>
-          <a href="/#about">About</a>
-          <a href="/#projects" aria-current="page">Work</a>
-          <a href="/main2.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+          <a href={`${import.meta.env.BASE_URL}`}>Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Work</a>
+          <a href={`${import.meta.env.BASE_URL}main2.pdf`} target="_blank" rel="noopener noreferrer">
+            CV
+          </a>
         </nav>
       </header>
 
