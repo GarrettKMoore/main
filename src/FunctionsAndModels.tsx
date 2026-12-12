@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import katex from 'katex'
 import 'katex/dist/katex.min.css'
+import { useEffect } from 'react'
 
 const initialLoad = 52
 const halfLife = 8
@@ -61,6 +62,21 @@ function FunctionsAndModels() {
 
   const selectedX = xForDay(days)
   const selectedY = yForLoad(load)
+
+  useEffect(() => {
+  // Change browser tab title
+  document.title = 'Functions and Models | GM'
+
+  // Change browser tab icon
+  const favicon = document.querySelector<HTMLLinkElement>(
+    'link[rel="icon"]'
+  )
+
+  if (favicon) {
+    favicon.href = `${import.meta.env.BASE_URL}gm.svg`
+    favicon.type = 'image/svg+xml'
+  }
+  }, [])
 
   return (
     <div className="site-shell fm-page">
