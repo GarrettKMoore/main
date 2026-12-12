@@ -67,8 +67,8 @@ function FunctionsAndModels() {
       <header className="navbar">
         <nav>
           <a href={import.meta.env.BASE_URL}>Home</a>
-          <a href="#about">About</a>
-          <a href="#projects">Work</a>
+          <a href={`${import.meta.env.BASE_URL}#about`}>About</a>
+          <a href={`${import.meta.env.BASE_URL}#projects`}>Work</a>
           <a href={`${import.meta.env.BASE_URL}main2.pdf`} target="_blank" rel="noopener noreferrer">
             CV
           </a>
