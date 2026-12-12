@@ -10,12 +10,12 @@ const projects = [
     title: 'Functions and Models',
     description:
       'Exploring the basic ideas of functions and their use as models of real-world phenomena.',
-    link: `${import.meta.env.BASE_URL}FunctionsAndModels/`,
+    link: `${import.meta.env.BASE_URL}/FunctionsAndModels/`,
   },
 ]
 
 function App() {
-  if (window.location.pathname === `${import.meta.env.BASE_URL}FunctionsAndModels/`) {
+  if (window.location.pathname === `${import.meta.env.BASE_URL}/FunctionsAndModels/`) {
     return <FunctionsAndModels />
   }
 
